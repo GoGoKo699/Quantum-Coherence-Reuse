@@ -373,3 +373,20 @@ The finite ladder has dimension $L-1$ and width $L-2$, but the lower bound is ab
 Approximate catalytic coherence, quadratic reference longevity, warnings about correlations, and Petz recovery are inherited foundations. The result established here is the matching globally composable mean-energy budget under the stated task and return criterion. A known coherent-state source is different from a gate on arbitrary unknown inputs, indefinite reuse at fixed error, or a free source of the qubits' mean energy.
 
 [Milestone map](MILESTONES.md) · [Watrous source bridge](WATROUS_BRIDGE.md) · [Complete scientific account](../science/README.md)
+
+## 11. One pair with a success flag
+
+Spend one unit of mean reference energy. Can a source give back the same reference and an exact coherent pair on half its attempts? The two fresh qubits already supply one excitation. Measuring their energy after successful preparation would give zero, one or two with probabilities $`1/4,1/2,1/4`$.
+
+Repeat on success. The chance of completing at least $`k`$ pairs is $`2^{-k}`$. Thus the expected number is $`1/2+1/4+\cdots=1`$. A calculation counting only the first success would give $`1/2`$. The [stopping argument](../science/heralded-return.md) shows that the reference must cover the energy distribution of **all** the completed pairs.
+
+Write $`\mu_j`$ for the cheapest reference's probability at level $`j`$. With probability one half the stock is empty. Otherwise it contains a pair plus an independent copy of the stock. Hence
+
+```math
+\mu_0=\tfrac12+\tfrac18\mu_0,\qquad
+\mu_1=\tfrac14\mu_0+\tfrac18\mu_1.
+```
+
+This gives $`\mu_0=4/7`$ and $`\mu_1=8/49`$. A pure ladder with amplitudes $`\sqrt{\mu_j}`$ and a covariant sector filter works. Merely sampling the same levels would remove the coherence. Since arbitrarily many successes have positive probability, even this one-unit stock needs unbounded support.
+
+Now allow the returned reference a small error while keeping the output exact. A finite ladder becomes possible. The matrix element joining zero to two excitations still forces a span of at least two. For larger batches that separation grows to $`N`$. The [span proof](../science/finite-span.md) explains how much additional width is needed to keep the return error small.

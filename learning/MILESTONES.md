@@ -356,6 +356,8 @@ Throughout, $N\ge2$ is even, qubit excitation gaps equal one, and the main unifo
 
 **Conceptual connection:** Matching a resource order requires matched inputs and accuracy conventions; a stronger or different task cannot inherit an advantage from a different baseline.
 
+**Worked comparison.** For one precharged pair and success probability one half, recover the geometric stock of mean one and explain why it needs unlimited support. Use the [success example](TUTORIAL.md#11-one-pair-with-a-success-flag) and [stopping proof](../science/heralded-return.md).
+
 **Source pointers:** [Resource accounting](../science/resource_accounting.md); [what is optimized](../science/model.md#what-is-optimized-and-what-is-not); [boundaries of the result](../science/interpretation.md#boundaries-of-the-result).
 
 ### M30 — The complete coherent-output budget
@@ -367,5 +369,7 @@ Throughout, $N\ge2$ is even, qubit excitation gaps equal one, and the main unifo
 **Dependencies and story role:** Dependencies: M12, M17, M23, M26, M27, M28 and M29. Story role: Integrates the entire narrative into a scientific conclusion whose significance and limits can be explained together.
 
 **Conceptual connection:** The contribution connects approximate asymmetry broadcasting to an optimized, globally composable source budget; global independence and returned-reference accuracy are established rather than inferred from local repeatability.
+
+**Return conditions.** Compare the deterministic joint-error result with [exact success](../science/heralded-return.md) and [exact outputs at finite span](../science/finite-span.md). Derive the unavoidable $`N`$-gap mode and explain why the span correction is logarithmic in inverse error for fixed $`1/2\le p\lt1`$ but proportional to $`\sqrt{N/\delta}`$ at certainty.
 
 **Source pointers:** [Scientific overview](../science/README.md); [uniform theorem](../science/model.md#uniform-theorem); [physical interpretation](../science/interpretation.md); [related work](../references/RELATED_WORK.md); [Watrous bridge](WATROUS_BRIDGE.md).

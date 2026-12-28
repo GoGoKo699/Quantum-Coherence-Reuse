@@ -99,3 +99,11 @@ N=\Theta(\delta E^2)
 $$
 
 in the stated even-output, sufficiently small global-error regime: the lower bound optimizes over all finite-mean-energy mixed references and covariant deterministic channels, while a single fixed conserving balanced-pair processor attains the order and retains all previous outputs in the error account. The theorem does not optimize the leading constant, establish a universal gate, or price efficient preparation, native locality, operation time, or controller synthesis. These scope conditions accompany the result throughout the scientific account.
+
+## Probabilistic conversion and exact return
+
+Marvian and Spekkens, [*The theory of manipulations of pure state asymmetry*](https://arxiv.org/abs/1104.0018), §IX, Theorem 26 and Corollary 27, give characteristic-function tests for pure-state ensemble transformations under symmetries. For a ladder, charge probabilities are the Fourier coefficients. A fixed-shift success filter must fit the weighted target distribution into the input in each sector. This principle underlies the explicit [sector contraction](../science/heralded-return.md).
+
+Here the target contains the very reference supplied at the start. Stopping at the first failure turns this requirement into a tail bound for arbitrary mixed inputs, and equality yields a geometric mixture of binomial laws. The [finite-span theorem](../science/finite-span.md) instead bounds the damage from repeatedly invoking an imperfect return and matches it with a tapered profile.
+
+[Quantum Heralded Phase Reference](https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference) uses phase-bearing signals for discrimination. [Heralded Gate Battery](https://github.com/GoGoKo699/Heralded-Gate-Battery) budgets a battery for an unknown input, while [Quantum Gate Battery Return](https://github.com/GoGoKo699/Quantum-Gate-Battery-Return) studies deterministic closed control. The present source starts with known energy eigenstates and must deliver an independent coherent product on success.

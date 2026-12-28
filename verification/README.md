@@ -32,6 +32,12 @@ Passing these calculations corroborates the selected finite identities and imple
 
 Run `python3 verification/check_structure.py` from the repository root. This standard-library script checks relative reader links and source heading fragments, the selected educational-anchor identity, exactly thirty milestone records with required fields and earlier prerequisites, and narrow private-workflow leakage indicators. It inventories every Markdown page for the separate hosted review. These checks do not establish scientific correctness, pedagogical quality, bibliography completeness, or rendered mathematics and visual quality.
 
+## Heralded filters and finite span
+
+Run `python verification/check_heralded.py` from the root. The [script](check_heralded.py) compares 256 exact renewal coefficients for three parameter pairs to direct mixtures over stopping counts 0 through 191. It checks the mean and reports the omitted probability above level 255. For nine small cases it builds the filter on computational basis strings and checks the accepted product. It also measures the change in the reference across 48 finite profiles. Increasing the radius reduces the sampled errors.
+
+These tests support the [renewal construction](../science/heralded-return.md) and the [tapered filter](../science/finite-span.md). General optimality and uniform constants rely on the proofs.
+
 ## Actual GitHub rendering
 
 The read-only [hosted mathematics workflow](../.github/workflows/hosted-math.yml) checks the exact proposed commit. Its [collector](hosted_math/capture_hosted_math.cjs) opens every tracked Markdown page on GitHub at widths 1440 and 760, comparing actual accessible MathML with the source expression structure and checking bounded geometry. Captured reports, HTML and full-page screenshots are retained as workflow artifacts for fourteen days. A passing automated comparison still requires visual inspection of equations, tables and navigation. It supplies no scientific proof or guarantee about future GitHub rendering.

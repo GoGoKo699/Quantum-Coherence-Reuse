@@ -6,7 +6,12 @@
 
 For even N≥2, prepare N coherent qubits from fresh |01> pairs while returning the same initially independent reference. Score half trace distance to the reference tensor the complete ideal |+> output batch. The optimal reference mean energy is Theta(sqrt(N/delta)) uniformly at 0<delta≤1/8. The converse permits arbitrary mixed finite-mean references and deterministic time-translation-covariant operations; the upper repeats one finite exactly conserving pair processor.
 
+With an invariant success flag, exact qubits and exact return cost Np/[2(1-p)] in initial mean reference energy at success probability 0<p<1. Unbounded support is necessary. For exact outputs and reference error delta, put e=max(1-p,delta). At p≥1/2 and 0<delta≤1/8 the minimum span is Theta(N+sqrt(N/e)·[1+ln(e/delta)]). These extensions allow a global covariant instrument and destructive failure.
+
 ## Routes
+
+- [Exact success](science/heralded-return.md) derives the stopped energy law and its filter.
+- [Finite span](science/finite-span.md) treats exact outputs with approximate return.
 
 - [Overview](README.md): physical question, principal law, assumptions and reproduction.
 - [Connected science](science/README.md): proof structure and topic ownership.
@@ -36,7 +41,7 @@ The sole educational anchor is John Watrous, The Theory of Quantum Information (
 - Global error includes every output and the returned reference. Marginal output quality does not replace this requirement.
 - Mixed, unbounded or sparse reference spectra are allowed in the converse when the first energy moment is finite. No variance bound is needed.
 - Arbitrary real spectra use time-translation covariance. The finite integer-ladder construction is its periodic special case.
-- The successful upper has no reference reset, postselection or discarded subsystem. The same pair unitary is reused; it may depend on the selected reference size.
+- The deterministic construction has no reference reset, postselection or discarded subsystem. The same pair unitary is reused; it may depend on the selected reference size.
 - A broader covariant optimization and a restricted sequential implementation have the same resource order; their finite optima are not asserted equal.
 - General catalytic preparation, quadratic marginal longevity, information-disturbance and sector-recovery tools are prior work. Do not attribute those principles to this result.
 - The finite computations exercise stated matrices and instances. They do not prove every parameter, certify priority, or establish an efficient hardware implementation.

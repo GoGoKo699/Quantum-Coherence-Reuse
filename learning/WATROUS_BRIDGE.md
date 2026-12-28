@@ -206,3 +206,9 @@ $$
 There is no analogous energy-continuity bound from trace distance alone on an unbounded spectrum: a probability $\eta$ placed at energy $M$ can add order $\eta M$ mean energy while changing the state by at most $\eta$. This is why the broad converse states its first-moment assumption explicitly, and why implementation leakage needs separate energy accounting.
 
 The [resource account](../science/resource_accounting.md) completes the bridge: all asymmetric inputs belong to the counted reference; the balanced qubits separately supply $N/2$ excitations; and number-selective control, preparation work, time, locality, and gate synthesis are not optimized by the mean-reference-energy theorem. These qualifications explain the physical quantity that the mathematical optimum measures.
+
+## From a classical outcome to a stopping law
+
+Combine Watrous §§2.2.1–2.2.2 and §§2.3.1–2.3.2. Keep an outcome register in a channel and select its success block. The result is a completely positive map whose output trace equals the success probability. Because the reference returns exactly and independently on success, the next conditional probability is again $`p`$. By §1.2.2 the number of successes before failure is geometric. The [stopping proof](../science/heralded-return.md) supplies the extra spectral argument that turns this classical observation into a bound on energy.
+
+For [imperfect return](../science/finite-span.md), keep subnormalized states. A success map contracts the trace norm on Hermitian differences by applying the map separately to the positive and negative parts. Dividing by the new success probability at each step would invalidate this argument. The resulting accumulated error explains why failure and return error enter the same span bound.
