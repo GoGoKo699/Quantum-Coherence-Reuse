@@ -72,3 +72,9 @@ The reference is supplied in its specified coherent state. Its initial mean ener
 The pair unitary uses number-selective rotations within total-energy sectors. Those rotations conserve energy and therefore do not logically require an extra phase reference. Their synthesis on a particular device can still require substantial control bandwidth, interaction time, gate count or calibration. A finite block description is not an efficient hardware implementation. The result imposes no native locality constraint and gives no bound on the strength or duration of those controls.
 
 Finally, the source prepares one specified family of known pure states. It does not implement arbitrary gates on unknown inputs, recover an unknown borrowed register, or promise an adaptive quantum comb for arbitrary future input choices. Reusing the known reference is established here under the stated balanced-pair interface and full joint-output score. The relevant stronger and weaker tasks are compared in [related work](../references/RELATED_WORK.md).
+
+## Charging an attempt with a success flag
+
+For [exact heralded preparation](heralded-return.md), pay the initial stock even on failure. The number of completely successful batches before the first failure has mean $`p/(1-p)`$. Their expected excitation is exactly the optimal reference mean $`Np/[2(1-p)]`$. The lower bound uses the full output energy law together with covariance. A calculation of average energy transfer alone would miss the constraint, because the fresh pairs already carry the desired mean.
+
+The [finite-span problem](finite-span.md) charges the diameter of the ladder. A high-energy tail can cost little in mean and still demand an arbitrarily large span. Its approximate return guarantee applies to a single successful batch. Reusing the altered state can affect both the probability and accuracy of subsequent successes.

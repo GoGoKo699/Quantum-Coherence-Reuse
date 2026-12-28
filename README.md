@@ -23,6 +23,24 @@ The constants are uniform in $N$ and $\delta$ in this domain. The [precise theor
 
 Every pair already supplies one excitation. Thus $N/2$ excitations are initially present in the qubit register, separately from the reference energy. The theorem characterizes the reference stock; it does not give a sublinear total preparation-energy claim.
 
+## What if failure is allowed?
+
+Require exact coherent qubits and exact reference return whenever a neutral flag says success. At success probability $`0\lt p\lt1`$ the [minimum initial mean energy](science/heralded-return.md) is
+
+```math
+E_{\min}=\frac{Np}{2(1-p)}.
+```
+
+An optimal reference has the energy distribution of a geometric number of coherent batches. Its mean is finite, yet **every** feasible exact reference has unbounded energy support. Failure can consume it. This protocol uses a global covariant instrument.
+
+If the outputs stay exact and only the reference may change by trace distance $`\delta`$, the [minimum energy span](science/finite-span.md) is finite. For $`1/2\le p\le1`$, $`0\lt\delta\le1/8`$ and $`e=\max(1-p,\delta)`$, it scales as
+
+```math
+L_{\min}=\Theta\!\left(N+\sqrt{N/e}\,[1+\ln(e/\delta)]\right).
+```
+
+The linear term records the separation between the all-zero and all-one components of the exact output. This remains necessary even when both components are tiny.
+
 ## Why balancing the pair matters
 
 The input $|01\rangle$ and desired $|++\rangle$ have the same mean excitation. The reference accommodates fluctuations without a systematic mean-energy transfer. A smooth reference profile then changes by a second difference under the relevant charge convolution, giving a one-pair joint trace error of order $L^{-2}$ for a reference of mean energy of order $L$. Reusing the same processor $N/2$ times gives a full joint error of order $N/L^2$.
@@ -58,13 +76,14 @@ With Python 3.10 or later, run from the repository root:
 ```bash
 python -m pip install -r verification/requirements.txt
 python verification/verify_processor.py
+python verification/check_heralded.py
 ```
 
 The [verification guide](verification/README.md) distinguishes direct finite-unitary and full-state calculations from analytical proofs. The [recorded output](verification/results.json) includes conservation, unitarity, global error and sequential-reuse checks. Finite computations do not certify every parameter or an experimental implementation.
 
 ## Scope
 
-The task prepares known coherent states from fresh precharged pairs. The reference is initially independent of the inputs, and all asymmetric controllers must be counted as part of it. The necessary bound allows general covariant channels; the attaining construction uses a finite exactly conserving unitary repeatedly. The result does not implement an arbitrary unknown-input gate or universal measurement channel, optimize finite-error constants, or establish indefinite reuse at fixed global error.
+The deterministic task prepares known coherent states from fresh precharged pairs. The reference is initially independent of the inputs, and all asymmetric controllers must be counted as part of it. The necessary bound allows general covariant channels; the attaining construction uses a finite exactly conserving unitary repeatedly. The result does not implement an arbitrary unknown-input gate or universal measurement channel, optimize finite-error constants, or establish indefinite reuse at fixed global error.
 
 ## Purpose and contact
 
