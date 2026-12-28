@@ -25,7 +25,7 @@ A covariant map on a span-$`L`$ input produces no output coherence at a frequenc
 Now keep previous qubits untouched and apply the same success map $`m`$ times. On tracing out the reference the subnormalized all-success state $`\omega_m`$ satisfies
 
 ```math
-\|\omega_m-p^m\psi_{mN}\|_1\le
+\Vert \omega_m-p^m\psi_{mN}\Vert _1\le
 2\delta\sum_{j=1}^m p^j\le 2\delta mp .
 ```
 
@@ -59,7 +59,7 @@ Let $`Z`$ be a centered fair binomial with $`N`$ trials, and write $`(P\nu)_x=\m
 
 ```math
 \mu_x\ge p(P\nu)_x,\qquad
-\|\sqrt\mu-\sqrt\nu\|_2\le\delta .
+\Vert \sqrt\mu-\sqrt\nu\Vert _2\le\delta .
 ```
 
 In each sector of total energy $`x+N/2`$ relative to the common origin, send the input basis vector with its fresh pairs to the normalized projection of the desired product with amplitude $`\sqrt{p(P\nu)_x/\mu_x}`$. Use zero for empty demand. Complete to an isometry with a neutral failure flag in the same sector, then extend to a sector unitary. The successful output is exact, and the stated norm bounds pure-state half trace distance. This construction is collective and uses no additional phase reference. A final profile on $`[-D,D]`$ and an initial one enlarged by at most $`N/2`$ on either side cost at most $`2D+N`$ span.
@@ -132,6 +132,6 @@ The last bound follows by Cauchy–Schwarz and the same subgaussian estimate. In
 \mu=\nu+d-b\nu_c .
 ```
 
-Increasing $`K`$ makes the subtraction fit in the central slack. It costs $`O(b^2)`$ in squared amplitude distance because on that interval it removes a common fraction of each probability. Hence $`\mu\ge pP\nu`$ and $`\|\sqrt\mu-\sqrt\nu\|_2\le Ce\exp(-aD/2)`$. Taking $`D`$ a sufficiently large multiple of $`\ell H`$ proves the upper bound.
+Increasing $`K`$ makes the subtraction fit in the central slack. It costs $`O(b^2)`$ in squared amplitude distance because on that interval it removes a common fraction of each probability. Hence $`\mu\ge pP\nu`$ and $`\Vert \sqrt\mu-\sqrt\nu\Vert _2\le Ce\exp(-aD/2)`$. Taking $`D`$ a sufficiently large multiple of $`\ell H`$ proves the upper bound.
 
 The [finite checks](../verification/README.md) test feasibility on actual integer ladders. They give examples of the filter and check the normalization independently of the asymptotic constants.
